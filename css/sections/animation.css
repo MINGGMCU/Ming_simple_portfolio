@@ -1,0 +1,63 @@
+@keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@-webkit-keyframes float {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0);
+  }
+}
+
+@keyframes move-left {
+  to {
+    transform: translateX(calc(-100% - 12px));
+  }
+}
+
+@-webkit-keyframes move-left {
+  to {
+    -webkit-transform: translateX(calc(-100% - 12px));
+  }
+}
+
+@keyframes move-right {
+  to {
+    transform: translateX(calc(100% + 12px));
+  }
+}
+
+@-webkit-keyframes move-right {
+  to {
+    -webkit-transform: translateX(calc(100% + 12px));
+  }
+}
+
+@keyframes bounce-x {
+  from { transform: translateX(0); }
+  to   { transform: translateX(40%); } /* tăng/giảm -30%..-50% tùy lượng icon */
+}
+
+@-webkit-keyframes bounce-x {
+  from { transform: translateX(0); }
+  to   { transform: translateX(40%); } /* tăng/giảm -30%..-50% tùy lượng icon */
+}
+
+
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
